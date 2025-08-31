@@ -1,0 +1,14 @@
+.experience_content{
+  display: flex;
+  justify-content: space-between;
+  gap: 50px;
+  margin-bottom:50px;
+  
+}
+
+.item_2_day{
+  color: blueviolet;
+  font-weight: bold;
+  width: 500px;
+  text-transform: uppercase;
+}
